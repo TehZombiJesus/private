@@ -121,24 +121,58 @@
 
 ## VPN & Network Security
 
-### 1. NordVPN: Always-On Security
+### 1. UniFi Dream Router (UDR): Your Future-Proof Home Network
 
-1. Sign up at [NordVPN](https://nordvpn.com/) and install their app on Windows and Android.
-2. Log in with your account and set "Always-On" VPN.
-3. Enable **Kill Switch** (Settings > Kill Switch); prevents leaks in case of disconnect.
-4. Use **NordLynx protocol** for best speeds and stability (Settings > VPN Protocol).
-5. Configure split tunneling for games and latency-sensitive apps (Settings > Split Tunneling).
-6. **Threat Protection**: Activate for blocking ads, malware, and trackers.
-7. Set up Meshnet if you need secure access across devices.
-8. Connect using servers closest to your location for best performance.
+1. **Once purchased and set up:**
+    - Place your ISP router/modem into **bridge mode** (disables its routing/Wi-Fi features; keeps modem/tv box working).
+    - Connect the UDR’s WAN port to the modem’s LAN port—the UDR now controls your home network and Wi-Fi.
+2. **UDR Initial Setup:**
+    - Complete the UniFi setup wizard via web interface or UniFi mobile app.
+    - Create your primary Wi-Fi network with a unique SSID.
+    - Choose **WPA3 security** if available.
+    - Set an admin password and store it in 1Password.
+    - Create one or more **guest networks** (for visitors).
+    - Enable **automatic firmware/security updates.**
+3. **Firewall & Threat Management:**
+    - Turn on **Threat Management** (IDS/IPS) for intrusion detection and blocking malicious traffic (consider “Detection” mode first; “Prevention” for stronger blocking—note that this may limit throughput on gigabit connections).
+    - Monitor real-time traffic, device connections, and new devices from the UniFi dashboard.
+    - Create VLANs if you wish to separate work-from-home, IoT, or guest devices.
+    - Set up parental controls and schedule internet access if needed.
+4. **VPN Integration:**
+    - Use the UDR’s built-in VPN server (OpenVPN or L2TP) if you want secure remote access to your home network.
+    - Continue to use **NordVPN** apps for outbound privacy/anonymity on all personal devices, both at home and when away.
+    - If needed, configure **NordVPN on the UDR** for network-wide VPN (advanced; usually keep device-level for individual privacy and optimal speeds).
+5. **Wi-Fi & Device Security:**
+    - Connect all devices to the UDR Wi-Fi network(s).
+    - Use the guest network for anyone outside your immediate family.
+    - Regularly check for new/unknown devices using the UniFi dashboard.
+6. **Router Maintenance:**
+    - Update UniFi OS and UDR firmware promptly when notified.
+    - Review device logs/alerts as part of quarterly “digital review.”
+    - Backup UDR configuration and store securely.
 
-### 2. Wi-Fi Router Security
+### 2. NordVPN: Always-On Privacy (Device-Level)
 
-1. Log into your router’s admin interface.
-2. Change admin password (NOT default!).
-3. Enable WPA3 if available.
-4. Create a guest network for visitors.
-5. Regularly check router devices list for unknown devices.
+1. **Continue to use NordVPN:**
+    - Install on all devices (PC, laptop, Android, etc.).
+    - Enable "Always-On" and **Kill Switch** in app settings.
+    - Use **NordLynx protocol** for the highest speed and stability.
+    - Optional: Use split tunneling in the app to bypass VPN on games/latency-sensitive apps.
+    - Use server locations closest to your location or as required for content/geo-restriction needs.
+
+### 3. Home Network Hygiene
+
+1. **Physical and digital security:**
+    - Place UDR in a central location for best Wi-Fi coverage, away from exterior walls.
+    - Set a unique, strong admin password for UDR.
+    - Write down key Wi-Fi and admin credentials, store in 1Password.
+2. **ISP modem/router:**
+    - Disable Wi-Fi and all routing functions on the ISP box (bridge mode) to eliminate security gaps.
+    - Only connect devices directly to the UDR network(s).
+
+---
+
+*With this upgrade, your home network will have best-in-class security, modern features, and improved privacy—all easily managed from the UniFi dashboard and your existing NordVPN setup for outbound traffic and device security.*
 
 ---
 
